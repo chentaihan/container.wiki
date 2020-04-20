@@ -120,4 +120,24 @@ lru的实现原理其实和LinkMap几乎一样，只不过lru在修改或是查�
 | 查询 | O\(logn\) |
 | 删除 | O\(logn\) |
 
+## [heap大堆](https://github.com/chentaihan/container/blob/master/heap/bigHeap.go)
+
+堆是对golang本身container/heap的简单封装，大堆中某个节点的值总是不大于其父节点的值；堆总是一棵完全二叉树。，时间复杂度如下：
+
+| 功能 | 时间复杂度 |
+| :--- | :--- |
+| 新增 | **O**\(logn\) |
+| 查询 | O\(n\) |
+| 删除 | O\(logn\) |
+
+## [heap小堆](https://github.com/chentaihan/container/blob/master/heap/smallHeap.go)
+
+堆是对golang本身container/heap的简单封装，小堆中某个节点的值总是不小于其父节点的值；堆总是一棵完全二叉树。，时间复杂度如下：
+
+| 功能 | 时间复杂度 |
+| :--- | :--- |
+| 新增 | **O**\(logn\) |
+| 查询 | O\(n\) |
+| 删除 | O\(logn\) |
+
 
